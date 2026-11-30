@@ -94,6 +94,10 @@ h2{font:600 clamp(30px,4.4vw,44px)/1.1 var(--sans);letter-spacing:-.02em;margin:
 
 .chips{display:flex;flex-wrap:wrap;gap:10px}
 .chip{font:500 13px var(--mono);padding:9px 14px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.02)}
+.edu{list-style:none;padding:0;margin-top:40px;border-top:1px solid var(--line)}
+.edu li{display:grid;grid-template-columns:80px 1fr;gap:20px;padding:18px 0;border-bottom:1px solid var(--line)}
+.edu b{display:block;font:600 18px/1.35 var(--sans)}
+.edu .org{display:block;margin-top:2px}
 .chip.hi{border-color:rgba(163,230,53,.45);color:var(--lime)}
 
 footer{border-top:1px solid var(--line);padding:56px 0 72px}
@@ -196,11 +200,16 @@ footer{border-top:1px solid var(--line);padding:56px 0 72px}
 
 <section>
   <div class="wrap">
-    <div class="label rv">Credentials</div>
+    <div class="label rv">Credentials &amp; education</div>
     <h2 class="rv">Certified across strategy, delivery and platform.</h2>
     <div class="chips rv">
-      <span class="chip hi">TOGAF® Certified</span><span class="chip hi">PMP®</span><span class="chip hi">Azure Data Engineer Associate</span><span class="chip">ITIL</span><span class="chip">Six Sigma</span><span class="chip">MSc Engineering &amp; Technology Management · Boğaziçi</span><span class="chip">BSc Management Information Systems · Boğaziçi</span><span class="chip">American Robert College of Istanbul · 1994</span>
+      <span class="chip hi">TOGAF® Certified</span><span class="chip hi">PMP®</span><span class="chip hi">Azure Data Engineer Associate</span><span class="chip">ITIL</span><span class="chip">Six Sigma</span>
     </div>
+    <ul class="edu">
+      <li class="rv"><span class="when">2005</span><div><b>MSc Industrial Engineering, Engineering &amp; Technology Management</b><span class="org">Boğaziçi University, Istanbul</span></div></li>
+      <li class="rv"><span class="when">2002</span><div><b>BSc Management Information Systems</b><span class="org">Boğaziçi University, Istanbul</span></div></li>
+      <li class="rv"><span class="when">1994</span><div><b>Graduate</b><span class="org">American Robert College of Istanbul</span></div></li>
+    </ul>
   </div>
 </section>
 </main>
