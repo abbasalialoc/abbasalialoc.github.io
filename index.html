@@ -5,127 +5,277 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Abbas Ali Aloc · Lead AI Enterprise Architect</title>
 <meta name="description" content="Lead AI Enterprise Architect with 25+ years building enterprise AI and data platforms across banking, financial services, government and telco.">
+<meta name="theme-color" content="#05070d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2305070d'/%3E%3Cpath d='M8 23 16 8l8 15' stroke='%2322d3ee' stroke-width='2.5' fill='none'/%3E%3Ccircle cx='16' cy='8' r='2.5' fill='%23a3e635'/%3E%3Ccircle cx='8' cy='23' r='2.5' fill='%233b82f6'/%3E%3Ccircle cx='24' cy='23' r='2.5' fill='%23a78bfa'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#fbfaf8;--surface:#ffffff;--ink:#16181d;--muted:#5b616e;--line:#e6e3de;--accent:#0b5cad;--accent-soft:#e8f0fa}
-@media (prefers-color-scheme:dark){:root{--bg:#111317;--surface:#181b21;--ink:#eceef2;--muted:#a2a8b4;--line:#2a2e36;--accent:#6aa8ec;--accent-soft:#1a2738}}
+:root{
+  --bg:#05070d;--bg2:#0a0e1a;--ink:#e8edf7;--muted:#8b95ab;--line:rgba(120,150,220,.16);
+  --blue:#3b82f6;--cyan:#22d3ee;--lime:#a3e635;--violet:#a78bfa;--pink:#f472b6;
+  --mono:"JetBrains Mono",ui-monospace,monospace;--sans:"Space Grotesk",system-ui,sans-serif;
+}
 *{box-sizing:border-box;margin:0}
-body{background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
-.wrap{max-width:920px;margin:0 auto;padding:0 20px}
-header{padding:88px 0 56px;border-bottom:1px solid var(--line)}
-.eyebrow{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
-h1{font:600 clamp(36px,6vw,56px)/1.1 "Source Serif 4",Georgia,serif;margin:12px 0 8px;letter-spacing:-.01em}
-.role{font-size:20px;color:var(--muted)}
-.lead{font-size:18px;max-width:680px;margin-top:24px}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-.btn{display:inline-block;padding:10px 18px;border-radius:8px;font-weight:600;font-size:15px;border:1px solid var(--line);color:var(--ink);background:var(--surface)}
-.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
-.btn:hover{text-decoration:none;border-color:var(--accent)}
-section{padding:56px 0;border-bottom:1px solid var(--line)}
-h2{font:600 26px/1.2 "Source Serif 4",Georgia,serif;margin-bottom:24px}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px}
-.stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px}
-.stat b{display:block;font:600 32px/1.1 "Source Serif 4",Georgia,serif;color:var(--accent)}
-.stat span{display:block;margin-top:6px;font-size:14px;color:var(--muted)}
-.timeline{list-style:none;padding:0}
-.timeline li{display:grid;grid-template-columns:130px 1fr;gap:20px;padding:18px 0;border-top:1px solid var(--line)}
-.timeline li:first-child{border-top:0}
-.when{font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums;padding-top:2px}
-.timeline h3{font-size:17px;font-weight:600}
-.timeline .org{color:var(--muted);font-weight:500}
-.timeline p{margin-top:4px;color:var(--muted);font-size:15px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px}
-.card h3{font-size:16px;font-weight:600;margin-bottom:6px}
-.card p{font-size:15px;color:var(--muted)}
-.card .links{margin-top:10px;font-size:14px;display:flex;gap:14px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{background:var(--accent-soft);color:var(--ink);border-radius:999px;padding:6px 14px;font-size:14px}
-footer{padding:40px 0 64px;color:var(--muted);font-size:14px}
-@media (max-width:560px){header{padding:56px 0 40px}.timeline li{grid-template-columns:1fr;gap:4px}}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px;position:relative}
+.label{font:500 12px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--lime)}
+.label::before{content:"> ";color:var(--blue)}
+
+/* hero */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:96px 0 72px;overflow:hidden}
+#net{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(ellipse 60% 50% at 20% 40%,rgba(59,130,246,.18),transparent 70%),
+             radial-gradient(ellipse 50% 40% at 85% 20%,rgba(167,139,250,.14),transparent 70%),
+             radial-gradient(ellipse 50% 40% at 70% 90%,rgba(163,230,53,.08),transparent 70%),
+             linear-gradient(to bottom,transparent 70%,var(--bg))}
+.hero .wrap{z-index:1;width:100%}
+h1{font:700 clamp(44px,8.5vw,96px)/1 var(--sans);letter-spacing:-.035em;margin:20px 0 18px;
+  background:linear-gradient(100deg,#fff 10%,#9cc2ff 45%,var(--cyan) 70%,var(--lime));-webkit-background-clip:text;background-clip:text;color:transparent}
+.tagline{font-size:clamp(20px,2.6vw,28px);font-weight:500;max-width:720px;line-height:1.35}
+.tagline em{font-style:normal;color:var(--cyan)}
+.sub{color:var(--muted);max-width:640px;margin-top:18px;font-size:17px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.btn{font:500 14px/1 var(--mono);padding:14px 20px;border-radius:6px;border:1px solid var(--line);background:rgba(10,14,26,.6);backdrop-filter:blur(6px);transition:border-color .2s,box-shadow .2s,transform .2s}
+.btn:hover{border-color:var(--cyan);box-shadow:0 0 24px rgba(34,211,238,.25);transform:translateY(-1px)}
+.btn.primary{background:linear-gradient(100deg,var(--blue),#2563eb);border-color:transparent;color:#fff;box-shadow:0 0 32px rgba(59,130,246,.35)}
+.btn.primary:hover{box-shadow:0 0 40px rgba(59,130,246,.55)}
+.scroll{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);z-index:1;font:400 11px var(--mono);letter-spacing:.2em;color:var(--muted)}
+
+/* sections */
+section{padding:96px 0;position:relative}
+section+section{border-top:1px solid var(--line)}
+h2{font:600 clamp(30px,4.4vw,44px)/1.1 var(--sans);letter-spacing:-.02em;margin:14px 0 40px;max-width:760px}
+.intro{color:var(--muted);max-width:640px;margin:-24px 0 40px;font-size:17px}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.stat{--c:var(--blue);position:relative;padding:26px 24px;border:1px solid var(--line);border-radius:10px;background:linear-gradient(160deg,rgba(255,255,255,.03),transparent);overflow:hidden;transition:border-color .3s,box-shadow .3s}
+.stat::before{content:"";position:absolute;left:0;top:0;height:2px;width:100%;background:linear-gradient(90deg,var(--c),transparent)}
+.stat:hover{border-color:var(--c);box-shadow:0 0 30px color-mix(in srgb,var(--c) 25%,transparent)}
+.stat b{display:block;font:700 46px/1 var(--sans);color:var(--c);text-shadow:0 0 24px color-mix(in srgb,var(--c) 45%,transparent);font-variant-numeric:tabular-nums}
+.stat span{display:block;margin-top:12px;font-size:15px;color:var(--muted)}
+.stat:nth-child(2){--c:var(--cyan)}.stat:nth-child(3){--c:var(--lime)}.stat:nth-child(4){--c:var(--violet)}
+
+/* vision */
+.vision{background:radial-gradient(ellipse 70% 60% at 50% 0%,rgba(167,139,250,.10),transparent 70%)}
+.principles{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.p{--c:var(--violet);padding:28px;border-radius:10px;border:1px solid var(--line);background:rgba(10,14,26,.7)}
+.p .n{font:500 13px var(--mono);color:var(--c)}
+.p h3{font:600 22px/1.25 var(--sans);margin:14px 0 10px}
+.p p{color:var(--muted);font-size:15.5px}
+.p:nth-child(2){--c:var(--cyan)}.p:nth-child(3){--c:var(--lime)}
+
+/* timeline */
+.tl{list-style:none;padding:0 0 0 28px;position:relative}
+.tl::before{content:"";position:absolute;left:5px;top:8px;bottom:8px;width:2px;background:linear-gradient(to bottom,var(--lime),var(--cyan),var(--blue),var(--violet))}
+.tl li{position:relative;padding:0 0 40px}
+.tl li:last-child{padding-bottom:0}
+.tl li::before{content:"";position:absolute;left:-28px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--cyan);box-shadow:0 0 12px var(--cyan)}
+.tl li:first-child::before{border-color:var(--lime);box-shadow:0 0 14px var(--lime)}
+.when{font:500 13px var(--mono);color:var(--lime)}
+.tl h3{font:600 21px/1.3 var(--sans);margin:6px 0 2px}
+.org{color:var(--cyan);font-weight:500}
+.tl p{color:var(--muted);max-width:720px;margin-top:6px}
+
+/* focus + workshops */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.card{padding:24px;border-radius:10px;border:1px solid var(--line);background:rgba(255,255,255,.02);transition:border-color .25s,transform .25s,box-shadow .25s}
+.card:hover{border-color:rgba(34,211,238,.5);transform:translateY(-2px);box-shadow:0 10px 40px rgba(34,211,238,.08)}
+.card .k{font:500 12px var(--mono);color:var(--lime);letter-spacing:.08em}
+.card h3{font:600 19px/1.3 var(--sans);margin:10px 0 8px}
+.card p{color:var(--muted);font-size:15px}
+.links{display:flex;gap:10px;margin-top:16px}
+.links a{font:500 13px var(--mono);padding:7px 12px;border-radius:5px;border:1px solid var(--line);color:var(--cyan)}
+.links a:hover{border-color:var(--cyan);background:rgba(34,211,238,.08)}
+
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{font:500 13px var(--mono);padding:9px 14px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.02)}
+.chip.hi{border-color:rgba(163,230,53,.45);color:var(--lime)}
+
+footer{border-top:1px solid var(--line);padding:56px 0 72px}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+.foot h3{font:600 28px/1.2 var(--sans);letter-spacing:-.01em}
+.foot small{display:block;color:var(--muted);font:400 12px var(--mono);margin-top:28px}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media (max-width:560px){section{padding:72px 0}.hero{padding:80px 0 64px}.scroll{display:none}}
 </style>
 </head>
 <body>
-<header>
+
+<header class="hero">
+  <canvas id="net" aria-hidden="true"></canvas>
   <div class="wrap">
-    <div class="eyebrow">Dubai, UAE</div>
+    <div class="label">Lead AI Enterprise Architect · Dubai</div>
     <h1>Abbas Ali Aloc</h1>
-    <div class="role">Lead AI Enterprise Architect</div>
-    <p class="lead">I help enterprises turn AI and data from pilots into platforms. For 25+ years I've worked across banking, financial services, government and telco: setting AI architecture strategy, building the teams that deliver it, and advising C-suites and architecture boards on what to build and how to govern it.</p>
+    <p class="tagline">Turning enterprise AI from <em>pilots</em> into <em>platforms</em>, and platforms into the way the business runs.</p>
+    <p class="sub">25+ years across banking, financial services, government and telco. Former Microsoft Principal leading a 200-engineer global Data &amp; AI Centre of Excellence. Now driving enterprise AI transformation at KPMG.</p>
     <div class="cta">
       <a class="btn primary" href="https://www.linkedin.com/in/abbasalialoc">Connect on LinkedIn</a>
-      <a class="btn" href="https://abbasalialoc.github.io/workshops-site/">Free architect workshops</a>
-      <a class="btn" href="https://github.com/abbasalialoc">GitHub</a>
+      <a class="btn" href="#vision">Read the vision</a>
+      <a class="btn" href="https://abbasalialoc.github.io/workshops-site/">Free workshops</a>
     </div>
   </div>
+  <div class="scroll">SCROLL ↓</div>
 </header>
 
 <main>
 <section>
   <div class="wrap">
-    <h2>Leadership at a glance</h2>
+    <div class="label rv">Impact</div>
+    <h2 class="rv">Leadership at scale, measured in outcomes.</h2>
     <div class="stats">
-      <div class="stat"><b>200</b><span>engineers in the worldwide Data &amp; AI Centre of Excellence I led at Microsoft</span></div>
-      <div class="stat"><b>$20M</b><span>revenue stream owned, with a team of 11 Cloud Solution Architects</span></div>
-      <div class="stat"><b>130%</b><span>year-on-year growth in Data &amp; AI delivery, four years running</span></div>
-      <div class="stat"><b>400+</b><span>enterprise engagements as a trusted advisor to C-suites and architecture boards</span></div>
+      <div class="stat rv"><b data-count="200">200</b><span>engineers in the worldwide Data &amp; AI Centre of Excellence I led at Microsoft</span></div>
+      <div class="stat rv"><b data-count="20" data-pre="$" data-suf="M">$20M</b><span>revenue stream owned, with a team of 11 Cloud Solution Architects</span></div>
+      <div class="stat rv"><b data-count="130" data-suf="%">130%</b><span>year-on-year growth in Data &amp; AI delivery, four years running</span></div>
+      <div class="stat rv"><b data-count="400" data-suf="+">400+</b><span>enterprise engagements advising C-suites and architecture boards</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="vision" id="vision">
+  <div class="wrap">
+    <div class="label rv">Vision</div>
+    <h2 class="rv">The next decade belongs to the AI-native enterprise.</h2>
+    <p class="intro rv">Most organisations have run their AI experiments. The ones that win will be those that turn AI into an operating capability: governed, scalable and owned by the business.</p>
+    <div class="principles">
+      <div class="p rv"><div class="n">01</div><h3>AI is an operating model, not a project.</h3><p>Value comes from shared platforms, reusable patterns and teams that ship continuously, not from a portfolio of disconnected pilots.</p></div>
+      <div class="p rv"><div class="n">02</div><h3>Governance is how you move fast.</h3><p>In regulated industries, responsible AI and enterprise controls built in from day one are what let you go to production with confidence.</p></div>
+      <div class="p rv"><div class="n">03</div><h3>Data is the product AI runs on.</h3><p>Agents and models are only as good as the data behind them. AI-ready platforms with clear ownership are the real competitive moat.</p></div>
     </div>
   </div>
 </section>
 
 <section>
   <div class="wrap">
-    <h2>Experience</h2>
-    <ul class="timeline">
-      <li><div class="when">2025 – now</div><div><h3>Solution Architect, AI &amp; Data <span class="org">· KPMG</span></h3><p>Leading enterprise AI transformation for FSI, banking, government and telco clients. Advising C-suites on AI platform selection, data mesh and responsible AI governance; 20% YoY growth in Data &amp; AI team capacity.</p></div></li>
-      <li><div class="when">2023 – 2024</div><div><h3>Director of Data &amp; AI <span class="org">· CloudCan</span></h3><p>Set AI architecture strategy and led engineering teams building cloud-native AI applications on Azure, with reusable MLOps pipelines and AI-ready data platforms.</p></div></li>
-      <li><div class="when">2017 – 2023</div><div><h3>Principal Cloud Solution Architect, Data &amp; AI <span class="org">· Microsoft Gulf</span></h3><p>Owned a $20M revenue stream and a team of 11 architects; led a 200-engineer global Data &amp; AI Centre of Excellence. Speaker at 35+ global events including Microsoft Ignite and TechEd.</p></div></li>
-      <li><div class="when">2003 – 2017</div><div><h3>Senior Premier Field Engineer and Support Engineer <span class="org">· Microsoft Gulf &amp; Microsoft Türkiye</span></h3><p>Data platform architecture advisory for premier enterprise clients; a global record of 400+ architecture and health-check deliveries.</p></div></li>
+    <div class="label rv">Trajectory</div>
+    <h2 class="rv">Two decades from data engines to enterprise AI strategy.</h2>
+    <ul class="tl">
+      <li class="rv"><div class="when">2025 → NOW</div><h3>Solution Architect, AI &amp; Data <span class="org">· KPMG</span></h3><p>Leading enterprise AI transformation for FSI, banking, government and telco clients. Advising C-suites on AI platform selection, data mesh and responsible AI governance; 20% YoY growth in Data &amp; AI team capacity.</p></li>
+      <li class="rv"><div class="when">2023 → 2024</div><h3>Director of Data &amp; AI <span class="org">· CloudCan</span></h3><p>Set AI architecture strategy and led engineering teams building cloud-native AI applications on Azure, with reusable MLOps pipelines and AI-ready data platforms.</p></li>
+      <li class="rv"><div class="when">2017 → 2023</div><h3>Principal Cloud Solution Architect, Data &amp; AI <span class="org">· Microsoft Gulf</span></h3><p>Owned a $20M revenue stream and a team of 11 architects; led a 200-engineer global Data &amp; AI Centre of Excellence. Speaker at 35+ global events including Microsoft Ignite and TechEd.</p></li>
+      <li class="rv"><div class="when">2003 → 2017</div><h3>Senior Premier Field Engineer <span class="org">· Microsoft Gulf &amp; Türkiye</span></h3><p>Data platform architecture advisory for premier enterprise clients; a global record of 400+ architecture and health-check deliveries.</p></li>
     </ul>
   </div>
 </section>
 
 <section>
   <div class="wrap">
-    <h2>What I focus on</h2>
+    <div class="label rv">Focus</div>
+    <h2 class="rv">Where I create leverage.</h2>
     <div class="grid">
-      <div class="card"><h3>AI strategy &amp; governance</h3><p>Enterprise AI roadmaps, responsible AI, platform selection and operating models.</p></div>
-      <div class="card"><h3>Enterprise architecture</h3><p>TOGAF-led target architectures across cloud, data and AI.</p></div>
-      <div class="card"><h3>AI &amp; data platforms</h3><p>Azure OpenAI, MLOps and LLM integration on top of Fabric, Databricks, Synapse and SQL estates.</p></div>
+      <div class="card rv"><div class="k">STRATEGY</div><h3>AI strategy &amp; governance</h3><p>Enterprise AI roadmaps, responsible AI, platform selection and operating models.</p></div>
+      <div class="card rv"><div class="k">ARCHITECTURE</div><h3>Enterprise architecture</h3><p>TOGAF-led target architectures across cloud, data and AI.</p></div>
+      <div class="card rv"><div class="k">PLATFORMS</div><h3>AI &amp; data platforms</h3><p>Azure OpenAI, agentic AI, MLOps and LLM integration on Fabric, Databricks, Synapse and SQL estates.</p></div>
     </div>
   </div>
 </section>
 
 <section>
   <div class="wrap">
-    <h2>Free architect workshops</h2>
-    <p style="color:var(--muted);margin:-12px 0 24px;max-width:680px">Open material for engineers stepping into architecture roles. Each comes as a full cohort programme and a shorter Essentials version.</p>
+    <div class="label rv">Giving back</div>
+    <h2 class="rv">Free architect workshops.</h2>
+    <p class="intro rv">Open material for engineers stepping into architecture roles. Each comes as a full cohort programme and a shorter Essentials version.</p>
     <div class="grid">
-      <div class="card"><h3>Generative &amp; Agentic AI Architect</h3><div class="links"><a href="https://abbasalialoc.github.io/workshops-site/gen-agentic-ai-architect/">Full</a><a href="https://abbasalialoc.github.io/workshops-site/gen-agentic-ai-architect/simple/">Essentials</a></div></div>
-      <div class="card"><h3>Data Architect</h3><div class="links"><a href="https://abbasalialoc.github.io/workshops-site/data-architect/">Full</a><a href="https://abbasalialoc.github.io/workshops-site/data-architect/simple/">Essentials</a></div></div>
-      <div class="card"><h3>Azure Architect</h3><div class="links"><a href="https://abbasalialoc.github.io/workshops-site/azure-architect/">Full</a><a href="https://abbasalialoc.github.io/workshops-site/azure-architect/simple/">Essentials</a></div></div>
-      <div class="card"><h3>Software Architect</h3><div class="links"><a href="https://abbasalialoc.github.io/workshops-site/software-architect/">Full</a><a href="https://abbasalialoc.github.io/workshops-site/software-architect/simple/">Essentials</a></div></div>
-      <div class="card"><h3>CRM / CX Architect</h3><div class="links"><a href="https://abbasalialoc.github.io/workshops-site/crm-cx-architect/">Full</a><a href="https://abbasalialoc.github.io/workshops-site/crm-cx-architect/simple/">Essentials</a></div></div>
-      <div class="card"><h3>Dynamics 365 Architect</h3><div class="links"><a href="https://abbasalialoc.github.io/workshops-site/crm-dynamics-architect/">Full</a><a href="https://abbasalialoc.github.io/workshops-site/crm-dynamics-architect/simple/">Essentials</a></div></div>
+      <div class="card rv"><div class="k">AI</div><h3>Generative &amp; Agentic AI Architect</h3><div class="links"><a href="https://abbasalialoc.github.io/workshops-site/gen-agentic-ai-architect/">Full</a><a href="https://abbasalialoc.github.io/workshops-site/gen-agentic-ai-architect/simple/">Essentials</a></div></div>
+      <div class="card rv"><div class="k">DATA</div><h3>Data Architect</h3><div class="links"><a href="https://abbasalialoc.github.io/workshops-site/data-architect/">Full</a><a href="https://abbasalialoc.github.io/workshops-site/data-architect/simple/">Essentials</a></div></div>
+      <div class="card rv"><div class="k">CLOUD</div><h3>Azure Architect</h3><div class="links"><a href="https://abbasalialoc.github.io/workshops-site/azure-architect/">Full</a><a href="https://abbasalialoc.github.io/workshops-site/azure-architect/simple/">Essentials</a></div></div>
+      <div class="card rv"><div class="k">SOFTWARE</div><h3>Software Architect</h3><div class="links"><a href="https://abbasalialoc.github.io/workshops-site/software-architect/">Full</a><a href="https://abbasalialoc.github.io/workshops-site/software-architect/simple/">Essentials</a></div></div>
+      <div class="card rv"><div class="k">CRM</div><h3>CRM / CX Architect</h3><div class="links"><a href="https://abbasalialoc.github.io/workshops-site/crm-cx-architect/">Full</a><a href="https://abbasalialoc.github.io/workshops-site/crm-cx-architect/simple/">Essentials</a></div></div>
+      <div class="card rv"><div class="k">CRM</div><h3>Dynamics 365 Architect</h3><div class="links"><a href="https://abbasalialoc.github.io/workshops-site/crm-dynamics-architect/">Full</a><a href="https://abbasalialoc.github.io/workshops-site/crm-dynamics-architect/simple/">Essentials</a></div></div>
     </div>
   </div>
 </section>
 
 <section>
   <div class="wrap">
-    <h2>Credentials</h2>
-    <div class="chips">
-      <span class="chip">TOGAF® Certified</span><span class="chip">PMP®</span><span class="chip">Azure Data Engineer Associate</span><span class="chip">ITIL</span><span class="chip">Six Sigma</span><span class="chip">MSc Engineering &amp; Technology Management, Boğaziçi</span><span class="chip">BSc Management Information Systems, Boğaziçi</span>
+    <div class="label rv">Credentials</div>
+    <h2 class="rv">Certified across strategy, delivery and platform.</h2>
+    <div class="chips rv">
+      <span class="chip hi">TOGAF® Certified</span><span class="chip hi">PMP®</span><span class="chip hi">Azure Data Engineer Associate</span><span class="chip">ITIL</span><span class="chip">Six Sigma</span><span class="chip">MSc Engineering &amp; Technology Management · Boğaziçi</span><span class="chip">BSc Management Information Systems · Boğaziçi</span>
     </div>
   </div>
 </section>
 </main>
 
 <footer>
-  <div class="wrap">Abbas Ali Aloc · <a href="https://www.linkedin.com/in/abbasalialoc">LinkedIn</a> · <a href="https://abbasalialoc.github.io/workshops-site/">Workshops</a></div>
+  <div class="wrap">
+    <div class="foot">
+      <h3>Building an AI-native organisation?<br><span style="color:var(--cyan)">Let's talk.</span></h3>
+      <div class="cta" style="margin:0"><a class="btn primary" href="https://www.linkedin.com/in/abbasalialoc">LinkedIn</a><a class="btn" href="https://github.com/abbasalialoc">GitHub</a></div>
+    </div>
+    <small>© Abbas Ali Aloc</small>
+  </div>
 </footer>
+
+<script>
+(() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  const c = document.getElementById('net'), x = c.getContext('2d');
+  const cols = ['59,130,246', '34,211,238', '163,230,53', '167,139,250'];
+  let w, h, dpr, nodes = [], mouse = {x: -9999, y: -9999};
+  function size() {
+    dpr = Math.min(devicePixelRatio || 1, 2);
+    w = c.clientWidth; h = c.clientHeight;
+    c.width = w * dpr; c.height = h * dpr; x.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const n = Math.round(Math.min(90, w * h / 16000));
+    nodes = Array.from({length: n}, () => ({
+      x: Math.random() * w, y: Math.random() * h,
+      vx: (Math.random() - .5) * .25, vy: (Math.random() - .5) * .25,
+      r: Math.random() * 1.6 + .8, c: cols[Math.random() * cols.length | 0]
+    }));
+  }
+  function frame() {
+    x.clearRect(0, 0, w, h);
+    const d = 140;
+    for (let i = 0; i < nodes.length; i++) {
+      const a = nodes[i];
+      for (let j = i + 1; j < nodes.length; j++) {
+        const b = nodes[j], dx = a.x - b.x, dy = a.y - b.y, q = dx * dx + dy * dy;
+        if (q < d * d) {
+          x.strokeStyle = `rgba(${a.c},${(1 - Math.sqrt(q) / d) * .35})`;
+          x.lineWidth = .7; x.beginPath(); x.moveTo(a.x, a.y); x.lineTo(b.x, b.y); x.stroke();
+        }
+      }
+      const mx = a.x - mouse.x, my = a.y - mouse.y, near = mx * mx + my * my < 160 * 160;
+      x.fillStyle = `rgba(${a.c},${near ? 1 : .75})`;
+      x.beginPath(); x.arc(a.x, a.y, near ? a.r * 1.8 : a.r, 0, 7); x.fill();
+      if (!reduce) {
+        a.x += a.vx; a.y += a.vy;
+        if (a.x < 0 || a.x > w) a.vx *= -1;
+        if (a.y < 0 || a.y > h) a.vy *= -1;
+      }
+    }
+    if (!reduce) requestAnimationFrame(frame);
+  }
+  addEventListener('resize', () => { size(); if (reduce) frame(); });
+  c.parentElement.addEventListener('pointermove', e => { const r = c.getBoundingClientRect(); mouse = {x: e.clientX - r.left, y: e.clientY - r.top}; });
+  c.parentElement.addEventListener('pointerleave', () => mouse = {x: -9999, y: -9999});
+  size(); frame();
+
+  const count = el => {
+    const t = +el.dataset.count, pre = el.dataset.pre || '', suf = el.dataset.suf || '', t0 = performance.now();
+    const step = now => { const p = Math.min(1, (now - t0) / 1400), e = 1 - Math.pow(1 - p, 3);
+      el.textContent = pre + Math.round(t * e) + suf; if (p < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+  };
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    e.target.classList.add('in');
+    const b = e.target.querySelector('[data-count]');
+    if (b && !reduce) count(b);
+    io.unobserve(e.target);
+  }), {threshold: .15});
+  document.querySelectorAll('.rv').forEach(el => io.observe(el));
+})();
+</script>
 </body>
 </html>
